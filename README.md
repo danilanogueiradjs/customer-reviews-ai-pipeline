@@ -48,7 +48,7 @@ O repositório inclui queries SQL sobre a Camada Silver para responder a pergunt
 
 1. Clone o repositório e acesse a pasta do projeto:
    ```bash
-   git clone [https://github.com/danilanogueiradjs/customer-reviews-ai-pipeline.git](https://github.com/danilanogueiradjs/customer-reviews-ai-pipeline.git)
+   git clone https://github.com/danilanogueiradjs/customer-reviews-ai-pipeline.git
    cd customer-reviews-ai-pipeline
    ```
 
